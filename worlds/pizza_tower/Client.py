@@ -250,8 +250,6 @@ async def parse_game_packets(ctx: PTContext, data):
                             ctx.server_msgs.append(add_players_package)
                     else:
                         ctx.server_msgs.append(ctx.connected_msg)
-                    #send tags to proxy when connected
-                    ctx.server_msgs.append({"cmd": "UpdateTags", "tags": ctx.tags})
                     ctx.update_items()
             elif not ctx.is_proxy_connected():
                 break
