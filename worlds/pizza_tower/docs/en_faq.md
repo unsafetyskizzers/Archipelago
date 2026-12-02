@@ -1,3 +1,5 @@
+# FAQ
+
 ## Where is the Pizza Tower Client?
 It should be under the "Client" tab of your Archipelago Launcher. If you've just installed pizza_tower.apworld, you'll need to restart the Archipelago Launcher in order for it to show up (this is good practice after installing any other apworlds as well).
 
