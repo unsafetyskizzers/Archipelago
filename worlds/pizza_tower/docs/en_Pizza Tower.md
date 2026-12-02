@@ -2,7 +2,7 @@
 
 ## How do I obtain my options file?
 
-When you have the Pizza Tower APWorld installed you can generate one by clicking "Generate Template Options" or using the "Options Creator" inside of the Archipelago Launcher.
+After you install the Pizza Tower APWorld, you can generate one by clicking "Generate Template Options" or using the "Options Creator" inside of the Archipelago Launcher.
 
 ## What does randomization do to this game?
 
@@ -16,8 +16,8 @@ Just like a normal playthrough of Pizza Tower: defeat Pizzaface, bring down the 
 
 Completing levels, collecting Toppins, and defeating bosses will each provide an item. Additionally, the following can be enabled as locations if desired:
 - Tower Secret Treasures
-- Secrets
-- Secret Completions
+- Entering secrets
+- Completing secrets
 - S Ranks
 - P Ranks
 - Chef Tasks (Achievements)
