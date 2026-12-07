@@ -1459,8 +1459,8 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
             "BOUNCE | UPPER | CRUSH"
         ),
         "The Pig City Secret 3 Complete": (
-            "NONE",
-            "NONE",
+            "DJUMP",
+            "DJUMP",
             "NONE",
             "NONE"
         ),
