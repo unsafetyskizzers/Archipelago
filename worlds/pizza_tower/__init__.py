@@ -168,7 +168,7 @@ class PizzaTowerWorld(World):
             level_order[gate] = lvl
             boss_queue.remove(lvl) if level_data[lvl].is_boss else level_queue.remove(lvl)
 
-        if not self.options.shuffle_boss_keys.value and self.options.randomize_gates.value == self.options.randomize_gates.option_full_shuffle:
+        if not (self.options.shuffle_boss_keys.value or self.options.open_world.value) and self.options.randomize_gates.value == self.options.randomize_gates.option_full_shuffle:
             self.options.randomize_gates.value = self.options.randomize_gates.option_levels_and_bosses
             info(f"{self.player_name} set Randomize Hub Gates to Full Shuffle which requires Shuffle Boss Keys to be enabled, changing shuffle mode to Levels and Bosses")
 
