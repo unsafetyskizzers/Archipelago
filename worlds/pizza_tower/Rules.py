@@ -237,10 +237,10 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
             "GRAB+SJUMP+KNIGHT | UPPER+KNIGHT | GRAB+BOUNCE+KNIGHT | GRAB+CRUSH+KNIGHT"
         ),
         "Pizzascape Secret 1 Complete": (
-            "KNIGHT",
-            "KNIGHT",
-            "KNIGHT",
-            "KNIGHT"
+            "NONE",
+            "NONE",
+            "NONE",
+            "NONE"
         ),
         "Pizzascape Secret 2 Complete": (
             "KNIGHT",
@@ -1007,8 +1007,8 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
             "CRUSH+TAUNT+BARR | SJUMP+TORN+TAUNT+BARR | SJUMP+SLAM+TAUNT+BARR | BOUNCE+TAUNT+BARR"
         ),
         "Crust Cove Secret 1 Complete": (
-            "BARR",
-            "BARR",
+            "NONE",
+            "NONE",
             "NONE",
             "NONE"
         ),
@@ -1429,7 +1429,7 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
             "SJUMP+SLAM | BOUNCE+SLAM | CRUSH | UPPER+SLAM"
         ),
         "The Pig City Secret 1": (
-            "DJUMP", 
+            "NONE", 
             "NONE", 
             "NONE", 
             "NONE"
@@ -1460,7 +1460,7 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
         ),
         "The Pig City Secret 3 Complete": (
             "DJUMP",
-            "DJUMP",
+            "NONE",
             "NONE",
             "NONE"
         ),
@@ -1673,10 +1673,10 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
             "NONE"
         ),
         "Oh Shit! Secret 2 Complete": (
-            "STICKY",
-            "STICKY",
-            "STICKY",
-            "STICKY"
+            "NONE",
+            "NONE",
+            "NONE",
+            "NONE"
         ),
         "Oh Shit! Secret 3 Complete": (
             "NONE",
