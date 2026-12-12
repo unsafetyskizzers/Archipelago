@@ -2580,7 +2580,8 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
         lvl_region = multiworld.get_region(lvl, world.player)
         #set hub rule for this gate
         gate_connection = hub_region.connect(lvl_region, hub_region.name + " to " + lvl_region.name)
-        set_rule(gate_connection, interpret_rule(gate, True))
+        if (world.floors_list.index(level_data[gate].floor) + 1) > options.bonus_ladders.value:
+            set_rule(gate_connection, interpret_rule(gate, True))
         #add toppin req for boss gates
         re_gen_passthrough = getattr(multiworld, "re_gen_passthrough",{})
         if level_data[gate].is_boss:
@@ -2618,7 +2619,7 @@ def set_rules(multiworld: MultiWorld, world: PizzaTowerWorld, options: PTOptions
 
     #access rules for floors
     for i in range(floors - 1): 
-        if options.bonus_ladders < (i+1):
+        if options.bonus_ladders.value < (i+1):
             set_rule(multiworld.get_entrance(world.floors_list[i] + " to " + world.floors_list[i+1], world.player), interpret_rule(world.floors_list[i], True))
 
     #pumpkin requirement for tricky treat
