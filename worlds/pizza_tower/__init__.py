@@ -184,6 +184,8 @@ class PizzaTowerWorld(World):
                     level_order[gate] = gates_queue.pop()
         #typed shuffle
         elif self.options.randomize_gates.value != self.options.randomize_gates.option_vanilla:
+            self.random.shuffle(boss_queue)
+            self.random.shuffle(level_queue)
             for gate in level_order:
                 if level_order[gate] == None:
                     if level_data[gate].is_boss:
